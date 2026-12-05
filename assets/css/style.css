@@ -196,3 +196,9 @@ blockquote cite { display: block; font-family: "Inter", sans-serif; font-style: 
 /* Equal card image heights */
 .card .thumb { position: relative; overflow: hidden; aspect-ratio: 4 / 3; }
 .card .thumb img { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+/* Stat card */
+.stat-card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 32px; }
+.stat-card .big { font-family: "Fraunces", Georgia, serif; font-size: 2.6rem; color: var(--accent); line-height: 1; margin: 18px 0 4px; }
+.stat-card .big:first-child { margin-top: 0; }
+.stat-card p:not(.big) { color: var(--muted); margin: 0; }
