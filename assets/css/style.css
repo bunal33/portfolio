@@ -202,3 +202,11 @@ blockquote cite { display: block; font-family: "Inter", sans-serif; font-style: 
 .stat-card .big { font-family: "Fraunces", Georgia, serif; font-size: 2.6rem; color: var(--accent); line-height: 1; margin: 18px 0 4px; }
 .stat-card .big:first-child { margin-top: 0; }
 .stat-card p:not(.big) { color: var(--muted); margin: 0; }
+
+/* Certifications list */
+.certs { list-style: none; padding: 0; margin: 0; }
+.certs li { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding: 16px 0; border-top: 1px solid var(--line); }
+.certs li:first-child { border-top: 0; }
+.certs h3 { margin: 0 0 2px; font-size: 1.05rem; }
+.certs p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+.certs .tag { white-space: nowrap; margin: 0; }
